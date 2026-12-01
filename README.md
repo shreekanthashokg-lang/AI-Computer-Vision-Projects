@@ -48,7 +48,7 @@ PRESENTLY COPUTER VISION IS USED IN :
 - Traffic Monitoring
 - Augmented Reality
 
-By learning Computer Vision, developers gain the ability to build intelligent systems capable of making decisions based on visual data.
+BY UNDERSTANDING AND LEARNING COMPUTER VISION, developers gain the ability to build intelligent systems capable of making decisions based on visual data.
 
 ---
 
