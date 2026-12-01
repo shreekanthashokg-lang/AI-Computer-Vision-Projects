@@ -103,7 +103,7 @@ THROUGH THE PROJECTS IN THIS REPOSITORY, I have gained practical experience in:
 
 # 📈 Learning Roadmap Followed
 
-The projects in this repository follow a structured progression designed to gradually build Computer Vision expertise.
+THE PROJECTS IN THIS REPOSITORY FOLLOW A STRICTURED PROGRESSION DESIGNED  to gradually build Computer Vision expertise.
 
 ```text
 Python Programming
