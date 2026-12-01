@@ -54,7 +54,7 @@ BY UNDERSTANDING AND LEARNING COMPUTER VISION, developers gain the ability to bu
 
 # 🧠 WHAT THIS REPOSITORY DEMONSTRATES 
 
-Through the projects in this repository, I have gained practical experience in:
+THROUGH THE PROJECTS IN THIS REPOSITORY, I have gained practical experience in:
 
 ### Fundamental Programming Skills
 - Python Programming
