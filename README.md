@@ -33,7 +33,7 @@ This repository was created with the following goals:
 
 Computer Vision is one of the fastest-growing domains within Artificial Intelligence. It enables machines to interpret visual information in a manner similar to human vision.
 
-Today, Computer Vision is used in:
+PRESENTLY COPUTER VISION IS USED IN : 
 
 - Autonomous Vehicles
 - Medical Imaging
