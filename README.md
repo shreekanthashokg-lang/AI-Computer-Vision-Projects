@@ -52,7 +52,7 @@ By learning Computer Vision, developers gain the ability to build intelligent sy
 
 ---
 
-# 🧠 What This Repository Demonstrates
+# 🧠 WHAT THIS REPOSITORY DEMONSTRATES 
 
 Through the projects in this repository, I have gained practical experience in:
 
