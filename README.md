@@ -71,7 +71,7 @@ Through the projects in this repository, I have gained practical experience in:
 - Noise Reduction
 - Edge Detection
 
-### Computer Vision Techniques
+### TECHNIQUES USED IN COPUTER VISION
 - Feature Extraction
 - Thresholding
 - Segmentation
