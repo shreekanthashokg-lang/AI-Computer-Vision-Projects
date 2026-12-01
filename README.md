@@ -177,7 +177,7 @@ This repository showcases expertise in:
 
 # 🏆 Key Outcomes
 
-By completing and expanding these projects, I have developed the ability to:
+BY COMPLETING AND EXPANDING THESE PROJECTS,  I have developed the ability to:
 
 - Process and analyze images using OpenCV.
 - Build real-time camera-based applications.
