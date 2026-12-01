@@ -188,4 +188,4 @@ BY COMPLETING AND EXPANDING THESE PROJECTS,  I have developed the ability to:
 - Design scalable Computer Vision workflows.
 - Build portfolio-ready AI projects suitable for real-world environments.
 
-These skills provide a solid foundation for advanced fields such as Deep Learning, Generative AI, Robotics, Autonomous Systems, Intelligent Surveillance, and Industrial AI applications.
+THESE SKILLS PROVIDE A SOLID FOUNDATION FOR ADVANCED FIELDS such as Deep Learning, Generative AI, Robotics, Autonomous Systems, Intelligent Surveillance, and Industrial AI applications.
