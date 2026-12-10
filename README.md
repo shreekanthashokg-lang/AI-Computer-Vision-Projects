@@ -139,7 +139,7 @@ THIS ROADMAP REFLECTS THE PRACTICAL LEARNING PATH commonly followed by Computer 
 
 # 💼 SKILLS DEMONSTRATED THROUGH THIS REPOSITORY 
 
-This repository showcases expertise in:
+THIS REPOSITORY SHOWCASES EXPERTISE IN:
 
 ✅ Python Programming
 
