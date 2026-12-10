@@ -92,7 +92,7 @@ THROUGH THE PROJECTS IN THIS REPOSITORY, I have gained practical experience in:
 - Classification
 - Bounding Box Prediction
 
-### Application Development
+### APPLICATION DEVELOPMENT
 - Attendance Systems
 - Security Monitoring
 - Surveillance Solutions
