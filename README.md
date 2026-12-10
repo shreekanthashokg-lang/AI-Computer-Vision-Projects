@@ -13,7 +13,7 @@ The primary objective of this repository is not just to learn computer vision bu
 
 ---
 
-# 🎯 Repository Objectives
+# 🎯 COMPLETE REPOSITORY OBJECTIVES
 
 This repository was created with the following goals:
 
