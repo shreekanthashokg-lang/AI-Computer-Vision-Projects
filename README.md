@@ -137,7 +137,7 @@ This roadmap reflects the practical learning path commonly followed by Computer 
 
 ---
 
-# 💼 Skills Demonstrated Through This Repository
+# 💼 SKILLS DEMONSTRATED THROUGH THIS REPOSITORY 
 
 This repository showcases expertise in:
 
