@@ -15,7 +15,7 @@ The primary objective of this repository is not just to learn computer vision bu
 
 # 🎯 COMPLETE REPOSITORY OBJECTIVES
 
-This repository was created with the following goals:
+THIS REPOSITORY WAS CREATED WITH THE FOLLOWING GOALS: 
 
 - Build a strong foundation in Computer Vision and Image Processing.
 - Understand how digital images are represented and processed.
