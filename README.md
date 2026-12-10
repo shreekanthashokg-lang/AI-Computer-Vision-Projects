@@ -133,7 +133,7 @@ Real-Time AI Applications
 Deployment & Production Systems
 ```
 
-This roadmap reflects the practical learning path commonly followed by Computer Vision Engineers and AI Developers.
+THIS ROADMAP REFLECTS THE PRACTICAL LEARNING PATH commonly followed by Computer Vision Engineers and AI Developers.
 
 ---
 
