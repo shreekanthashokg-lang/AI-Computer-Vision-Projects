@@ -101,7 +101,7 @@ THROUGH THE PROJECTS IN THIS REPOSITORY, I have gained practical experience in:
 
 ---
 
-# 📈 Learning Roadmap Followed
+# 📈 COMPLETE LEARNING ROADMAP FOLLOW UP
 
 THE PROJECTS IN THIS REPOSITORY FOLLOW A STRICTURED PROGRESSION DESIGNED  to gradually build Computer Vision expertise.
 
