@@ -31,7 +31,7 @@ This repository was created with the following goals:
 
 # 🌍 WHY NEED: COMPUTER VISION ?
 
-Computer Vision is one of the fastest-growing domains within Artificial Intelligence. It enables machines to interpret visual information in a manner similar to human vision.
+COMPUTER VISION IS ONE OF THE FASTEST-GROWING DOMANI WITHIN AI. It enables machines to interpret visual information in a manner similar to human vision.
 
 PRESENTLY COPUTER VISION IS USED IN : 
 
