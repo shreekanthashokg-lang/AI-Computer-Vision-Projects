@@ -48,7 +48,7 @@ The ultimate objective is to develop a strong foundation for designing intellige
 
 # 🎯 2. REPOSITORY OBJECTIVES
 
-The primary objective of this repository is to build practical expertise in Computer Vision through hands-on implementation.
+THE PRIMARY OBJECTIVES OF THIS REPOSITORY IS TO BUILD PRACTICAL expertise in Computer Vision through hands-on implementation.
 
 ## 🎯 Core Learning Objectives
 
