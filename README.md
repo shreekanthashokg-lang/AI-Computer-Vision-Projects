@@ -89,7 +89,7 @@ Topics include:
 
 UNDERSTAND ALGORITHMS USED TO IDENTIFY VISUAL PATTERNS AND EXTRACT MEANINGFUL INFORMATION. 
 
-These include:
+THESE INCLUDES : 
 
 - Contour detection
 - Shape recognition
@@ -103,7 +103,7 @@ These include:
 
 Develop systems capable of processing live video streams from cameras.
 
-Key areas include:
+KEY AREAS INCLUDE :
 
 - Webcam integration
 - Video capture
@@ -117,7 +117,7 @@ Key areas include:
 
 Explore how Deep Learning improves traditional Computer Vision systems.
 
-Focus areas include:
+FOCUS AREAS INCLUDES :
 
 - Neural-network-based computer vision
 - Object detection models
