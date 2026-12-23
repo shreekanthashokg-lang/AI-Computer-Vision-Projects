@@ -87,7 +87,7 @@ Topics include:
 
 ### 2.3 Learn Computer Vision Algorithms
 
-Understand algorithms used to identify visual patterns and extract meaningful information.
+UNDERSTAND ALGORITHMS USED TO IDENTIFY VISUAL PATTERNS AND EXTRACT MEANINGFUL INFORMATION. 
 
 These include:
 
